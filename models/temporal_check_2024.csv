@@ -1,0 +1,157 @@
+agency,unit,n,rep_any,rep_outside,same_any,same_outside,last_any,last_outside
+United States Department of the Air Force,Air Education and Training Command,476,46.484,2.431,40.226,4.074,39.672,4.29
+United States Department of the Air Force,Af Reserve Command,215,60.141,7.167,43.511,5.014,42.584,5.318
+United States Department of the Air Force,Air Combat Command,537,42.52,2.663,36.524,3.631,35.823,3.803
+United States Department of the Air Force,Air Mobility Command,314,40.524,4.01,38.44,4.062,38.055,4.268
+United States Department of the Air Force,Air Force Materiel Command,1991,46.279,6.2,39.34,4.575,38.827,4.785
+United States Department of the Air Force,Space Force,293,44.719,6.682,38.05,4.304,37.74,4.514
+United States Department of the Air Force,Haf Majcom,505,40.356,3.56,35.141,3.619,34.477,3.781
+United States Department of the Air Force,Af Global Strike Command,157,45.993,7.928,39.297,4.127,38.341,4.331
+United States Department of the Air Force,All other units (United States Department of the Air Force),758,52.396,2.687,39.19,4.348,38.589,4.58
+Department of Agriculture,Food Safety and Inspection Service,926,29.766,3.532,34.699,3.855,33.978,4.046
+Department of Agriculture,Forest Service,2845,37.127,8.276,39.268,5.872,38.704,6.114
+Department of Agriculture,Rural Development,466,31.987,1.978,32.206,3.059,32.328,3.341
+Department of Agriculture,"Research, Education, and Economics",943,27.773,3.107,33.621,4.048,33.242,4.143
+Department of Agriculture,Headquarters,364,32.534,0.374,30.97,2.925,31.051,3.05
+Department of Agriculture,Food and Nutrition Service,245,28.294,2.066,31.179,2.556,30.937,2.679
+Department of Agriculture,Farm Production and Conservation,2754,33.017,6.478,38.515,4.677,38.061,4.888
+Department of Agriculture,Marketing and Regulatory Programs,873,34.729,3.715,35.976,4.111,35.643,4.29
+Department of Agriculture,All other units (Department of Agriculture),269,34.726,6.132,34.131,3.686,33.58,3.796
+U.S. Agency for International Development,All other units (U.S. Agency for International Development),339,30.292,6.863,41.738,5.075,40.999,5.296
+United States Department of the Army,Army Cyber Command,240,55.179,4.59,41.974,4.634,41.426,4.825
+United States Department of the Army,US Army Acquisition Support Center,246,33.984,3.76,31.812,3.121,31.456,3.235
+United States Department of the Army,Army Futures Command,1106,31.924,4.905,32.736,3.455,32.387,3.565
+United States Department of the Army,Army Test & Evaluation Command,332,33.981,2.51,31.393,3.033,30.779,3.063
+United States Department of the Army,All other units (United States Department of the Army),3600,30.975,3.425,32.522,3.6,32.21,3.741
+United States Department of the Army,Civilian Human Resources Agency,494,33.325,2.685,33.281,3.234,33.685,3.512
+United States Department of the Army,Army Forces Command,166,46.461,1.885,33.105,2.823,32.534,3.048
+United States Department of the Army,"Headquarters, Department of the Army",305,43.735,1.528,30.705,2.505,30.73,2.734
+United States Department of the Army,Army Reserve Command,466,48.988,4.888,38.429,4.608,37.792,4.771
+United States Department of the Army,Army Training and Doctrine Command,649,42.647,2.286,35.051,3.219,34.397,3.407
+United States Department of the Army,Army Materiel Command,2974,43.412,2.399,38.14,3.882,37.552,4.057
+United States Department of the Army,All other units (United States Department of the Army),991,45.122,3.255,37.654,3.681,37.042,3.867
+Pension Benefit Guaranty Corporation,All other units (Pension Benefit Guaranty Corporation),118,16.526,1.518,21.993,1.668,22.53,1.805
+Department of Commerce,Census Bureau,1307,26.138,3.742,32.336,3.366,32.688,3.643
+Department of Commerce,International Trade Administration,162,40.394,4.028,39.632,4.627,39.204,4.878
+Department of Commerce,National Institute of Standards and Technology,253,20.627,4.563,27.855,2.944,27.67,3.136
+Department of Commerce,National Oceanic and Atmospheric Administration,1047,30.114,3.906,33.296,3.745,32.872,3.884
+Department of Commerce,U.S. Patent & Trademark Office,1526,15.266,3.941,30.598,3.161,31.13,3.63
+Department of Commerce,All other units (Department of Commerce),268,38.212,5.026,33.926,3.366,33.664,3.575
+National Credit Union Administration,All other units (National Credit Union Administration),170,20.57,7.242,30.157,3.377,29.864,3.456
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Washington Headquarters Services,310,47.174,3.249,38.934,3.935,38.168,4.122
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Information Systems Agency,600,34.172,2.462,33.295,3.081,33.078,3.225
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Logistics Agency,1048,54.122,3.082,40.739,4.35,40.253,4.63
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Contract Audit Agency,438,35.131,1.445,30.315,2.814,30.23,3.082
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Counterintelligence and Security Agency,513,35.494,2.501,32.529,2.95,32.786,3.21
+"OSD, Joint Staff, Defense Agencies, and Field Activities",DOD Education Activity,492,31.213,4.226,40.369,3.99,39.385,4.114
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Department of Defense Office of Inspector General,234,32.171,1.302,27.415,2.622,27.493,2.818
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Missile Defense Agency,147,32.562,3.538,34.697,3.406,34.243,3.555
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Commissary Agency,224,41.146,2.189,44.482,4.118,43.987,4.267
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Finance Accounting Service,884,39.834,2.935,34.917,3.57,35.032,3.841
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Health Agency (DHA),2035,48.737,5.155,43.912,5.077,43.121,5.17
+"OSD, Joint Staff, Defense Agencies, and Field Activities",Defense Contract Management Agency,563,35.923,2.612,33.934,3.41,34.027,3.692
+"OSD, Joint Staff, Defense Agencies, and Field Activities","All other units (OSD, Joint Staff, Defense Agencies, and Field Activities)",614,39.476,2.463,32.818,3.218,32.573,3.329
+Department of Justice,Office of the United States Attorneys,1105,36.079,8.47,32.83,4.006,32.348,4.134
+Department of Justice,"Bureau of Alcohol, Tobacco, Firearms and Explosives",500,32.973,4.012,36.533,3.743,35.543,3.766
+Department of Justice,Bureau of Prisons,1764,49.737,8.138,53.105,8.436,52.091,8.775
+Department of Justice,Criminal Division,151,43.602,9.339,30.809,3.754,30.298,4.001
+Department of Justice,Civil Division,223,38.594,9.353,28.475,3.231,28.661,3.445
+Department of Justice,Drug Enforcement Administration,734,25.196,2.395,29.297,2.836,28.377,2.829
+Department of Justice,Federal Bureau of Investigation,1070,31.113,7.18,40.622,5.026,39.165,5.077
+Department of Justice,Executive Office for Immigration Review,356,37.433,3.269,37.098,4.058,36.363,4.153
+Department of Justice,U.S. Marshals Service,509,27.228,2.494,35.377,3.453,34.308,3.602
+Department of Justice,All other units (Department of Justice),958,36.829,5.869,30.029,3.434,29.861,3.602
+Department of Labor,Bureau of Labor Statistics,273,28.614,3.759,26.539,2.634,26.876,2.857
+Department of Labor,Mine Safety and Health Administration,102,26.31,8.305,36.069,4.306,35.575,4.418
+Department of Labor,Occupational Safety and Health Administration,249,35.955,3.904,36.74,4.123,36.659,4.453
+Department of Labor,All other units (Department of Labor),1034,32.409,2.868,33.862,3.428,33.96,3.736
+Department of Energy,Office Of The Secretary And Direct Reports (S1 / S2 / DR),635,28.335,2.656,29.094,2.537,29.274,2.729
+Department of Energy,Office of the Under Secretary for Infrastructure (S3),144,29.801,6.092,33.283,3.738,33.493,4.023
+Department of Energy,Office of the Under Secretary for Science and Innovation (S4),348,24.312,3.959,27.586,2.86,27.686,2.969
+Department of Energy,Office of the Under Secretary for Nuclear Security (S5) and National Nuclear Security Administration (NNSA),349,31.024,2.313,31.778,3.305,31.546,3.481
+Department of Energy,Bonneville Power Administration (bpa),456,26.388,4.195,29.574,3.0,29.368,3.169
+Department of Energy,Western Area Power Administration (wapa),193,27.072,3.131,31.611,3.706,31.315,3.874
+Federal Energy Regulatory Commission,All other units (Federal Energy Regulatory Commission),217,24.346,7.559,25.607,2.612,25.947,2.865
+Department of Education,All other units (Department of Education),428,34.838,4.505,37.226,3.88,37.139,4.171
+Equal Employment Opportunity Commission,All other units (Equal Employment Opportunity Commission),236,34.739,3.369,33.306,3.811,33.17,4.096
+Environmental Protection Agency,Office of Air & Radiation,122,25.171,2.927,29.966,3.204,29.481,3.281
+Environmental Protection Agency,Office for Chem Safety & Pltn Prev,102,27.399,4.356,31.717,3.609,31.704,3.781
+Environmental Protection Agency,Office for Research & Development,156,15.274,1.901,26.503,2.64,26.339,2.746
+Environmental Protection Agency,All other units (Environmental Protection Agency),1221,23.979,3.161,28.369,2.9,28.462,3.082
+Federal Trade Commission,All other units (Federal Trade Commission),143,31.243,11.93,31.554,5.168,31.199,5.099
+General Services Administration,Office of the Commissioner - FAS,529,20.7,1.597,25.584,2.297,25.834,2.458
+General Services Administration,Office of the Commissioner PBS,684,24.0,1.672,27.46,2.557,27.497,2.816
+General Services Administration,All other units (General Services Administration),339,17.334,1.572,23.676,1.877,23.852,2.009
+Department of Health and Human Services,Administration for Children and Families,260,31.141,1.858,33.277,3.268,33.332,3.463
+Department of Health and Human Services,Centers for Disease Control & Prevention,1816,25.917,4.875,33.242,3.459,33.16,3.613
+Department of Health and Human Services,Centers for Medicare and Medicaid Services,821,26.712,4.253,29.864,2.838,29.881,3.011
+Department of Health and Human Services,Food and Drug Administration,2530,21.482,3.5,29.012,2.884,29.259,3.108
+Department of Health and Human Services,Health Resources and Services Administration,398,33.079,1.174,33.158,3.163,33.078,3.45
+Department of Health and Human Services,Indian Health Service,1955,28.918,3.963,35.077,3.331,34.695,3.404
+Department of Health and Human Services,National Institutes of Health (NIH),2381,22.631,3.378,28.762,2.881,28.611,3.007
+Department of Health and Human Services,Office of the Secretary,508,38.143,4.313,35.271,3.654,35.019,3.85
+Department of Health and Human Services,Office of Inspector General,243,16.757,2.142,24.363,2.463,24.298,2.506
+Department of Health and Human Services,All other units (Department of Health and Human Services),350,27.815,4.759,28.295,2.506,28.473,2.666
+Department of Homeland Security,Citizenship & Immigration Services,2490,28.988,1.614,28.944,2.729,28.949,2.928
+Department of Homeland Security,U.S. Customs and Border Protection,3754,32.099,2.815,38.669,4.391,37.483,4.415
+Department of Homeland Security,United States Coast Guard,975,36.652,2.75,32.007,3.105,31.504,3.211
+Department of Homeland Security,Federal Emergency Management Agency,2194,34.384,2.616,33.19,3.225,32.985,3.434
+Department of Homeland Security,U.S. Immigration and Customs Enforcement,1599,38.153,2.945,37.834,4.521,36.742,4.64
+Department of Homeland Security,Under Secretary for Management,285,38.798,2.678,32.94,2.934,32.307,3.045
+Department of Homeland Security,U.S. Secret Service,482,40.092,3.955,38.723,4.091,37.757,4.32
+Department of Homeland Security,Transportation Security Administration,5243,36.03,3.43,39.293,4.152,38.137,4.31
+Department of Homeland Security,Cybersecurity and Infrastructure Security Agency,438,37.55,4.425,33.724,3.132,33.503,3.328
+Department of Homeland Security,All other units (Department of Homeland Security),307,41.138,3.485,33.856,3.194,33.407,3.223
+Department of Housing and Urban Development,Assistant Secretary for Housing - FHA,311,23.838,1.857,29.526,2.372,29.867,2.637
+Department of Housing and Urban Development,Assistant Secretary for Public & Indian Housing,198,32.122,3.957,32.439,2.706,32.625,2.991
+Department of Housing and Urban Development,All other units (Department of Housing and Urban Development),571,37.608,3.078,36.192,3.916,36.149,4.287
+Department of the Interior,Bureau of Land Management,1111,34.782,4.14,37.211,5.073,36.708,5.251
+Department of the Interior,Bureau of Reclamation,678,31.241,4.686,32.125,3.642,31.617,3.677
+Department of the Interior,Bureau of Indian Affairs,341,37.398,3.267,36.975,3.632,37.031,3.813
+Department of the Interior,U.S. Geological Survey,916,28.076,5.557,32.111,3.911,31.829,4.147
+Department of the Interior,National Park Service,1808,34.772,4.345,38.613,5.268,37.779,5.35
+Department of the Interior,U.S. Fish and Wildlife Service,983,28.737,3.361,30.827,3.578,30.545,3.782
+Department of the Interior,Office of the Secretary of the Interior,371,29.144,1.111,32.142,2.986,31.956,3.184
+Department of the Interior,Bureau of Indian Education,158,31.276,1.636,33.48,2.857,33.691,3.136
+Department of the Interior,All other units (Department of the Interior),455,31.611,2.696,30.037,2.93,30.082,3.097
+National Science Foundation,All other units (National Science Foundation),184,30.932,7.468,36.281,4.38,35.724,4.377
+National Archives and Records Administration,All other units (National Archives and Records Administration),308,35.367,0.909,37.805,4.36,37.184,4.613
+Nuclear Regulatory Commission,All other units (Nuclear Regulatory Commission),399,30.896,4.818,34.42,3.988,34.198,4.299
+United States Department of the Navy,Secretary of the Navy Offices,183,42.849,3.086,36.333,3.416,35.836,3.597
+United States Department of the Navy,Naval Air Systems Command,1533,34.37,5.194,36.021,3.869,35.403,3.997
+United States Department of the Navy,Naval Supply Systems Command,232,48.133,3.676,37.873,3.559,37.495,3.725
+United States Department of the Navy,Naval Sea Systems Command,2520,33.787,4.659,34.767,3.837,34.053,3.948
+United States Department of the Navy,Naval Facilities Engineering Systems Command,488,45.825,3.827,38.472,4.331,38.245,4.62
+United States Department of the Navy,All other units (United States Department of the Navy),759,46.228,4.068,40.404,4.503,39.997,4.763
+United States Department of the Navy,Naval Information Warfare Systems Command,632,30.509,4.424,30.682,3.349,30.368,3.526
+United States Department of the Navy,"Commander, Navy Installations",261,54.148,2.082,44.195,5.218,43.699,5.491
+United States Department of the Navy,U.S. Fleet Forces Command,597,53.828,6.589,46.643,6.114,45.747,6.282
+United States Department of the Navy,U.S. Pacific Fleet Command,666,47.251,6.185,41.945,5.588,40.913,5.674
+United States Department of the Navy,Bupers _ Netc,280,37.29,4.323,33.065,3.518,32.637,3.713
+United States Department of the Navy,All other units (United States Department of the Navy),549,41.016,4.009,37.619,4.11,37.289,4.446
+Office of Personnel Management,All other units (Office of Personnel Management),260,25.829,2.351,29.547,2.615,29.557,2.839
+Small Business Administration,Office of Capital Access,566,19.141,1.704,26.662,2.27,26.934,2.512
+Small Business Administration,All other units (Small Business Administration),311,34.74,2.483,30.594,2.88,30.231,2.936
+Department of State,Bureau of Consular Affairs,232,34.383,1.975,37.484,3.804,36.603,4.076
+Department of State,Bureau of European and Eurasian Affairs,103,22.258,4.56,46.168,6.682,44.499,6.678
+Department of State,All other units (Department of State),1347,31.049,6.798,41.685,5.31,40.666,5.339
+Social Security Administration,"Deputy Commissioner for Budget, Finance, & Management",114,36.758,2.438,33.899,3.241,33.128,3.391
+Social Security Administration,Deputy Commissioner for Operations,5367,37.442,3.753,46.225,5.619,46.027,6.077
+Social Security Administration,Office of the Chief Information Officer,517,36.159,3.271,36.957,4.314,36.98,4.744
+Social Security Administration,Deputy Commissioner for Human Resources,128,47.733,2.312,42.615,4.778,42.334,5.014
+Social Security Administration,Deputy Commissioner for Hearings Operations,1060,28.605,3.608,37.503,4.06,38.068,4.522
+Social Security Administration,"DC for Analytics, Review, and Oversight",251,21.443,0.72,31.588,3.134,31.828,3.412
+Social Security Administration,All other units (Social Security Administration),197,35.902,4.119,40.472,4.499,39.691,4.848
+Department of Transportation,Ost,179,27.023,3.473,30.805,3.124,31.118,3.293
+Department of Transportation,Federal Aviation Administration (FAA),2172,31.386,4.364,35.654,4.09,35.402,4.29
+Department of Transportation,Fhwa,304,30.558,2.217,29.092,2.951,29.464,3.166
+Department of Transportation,Fra,147,20.749,5.17,26.993,2.864,27.348,3.065
+Department of Transportation,Fta,100,32.646,4.633,32.717,3.448,32.827,3.855
+Department of Transportation,All other units (Department of Transportation),468,32.14,3.661,33.028,3.575,32.984,3.778
+Department of the Treasury,Departmental Offices,226,42.552,7.422,33.735,3.36,33.282,3.542
+Department of the Treasury,Internal Revenue Service,7267,32.337,2.892,35.411,3.779,35.558,4.149
+Department of the Treasury,Office of the Comptroller of the Currency,432,28.7,6.463,31.397,3.783,31.258,4.092
+Department of the Treasury,Chief Counsel,312,34.548,6.997,32.935,4.381,33.006,4.79
+Department of the Treasury,Bureau of the Fiscal Service,474,44.409,3.422,36.56,3.881,36.142,4.106
+Department of the Treasury,All other units (Department of the Treasury),502,33.611,2.023,31.932,3.14,31.591,3.338
+All Other Agencies,All other units (Agencies),1148,33.302,4.329,33.259,3.733,33.161,3.903
