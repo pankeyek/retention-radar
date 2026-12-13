@@ -196,6 +196,10 @@ h3.rr-flow-q {{ font-size: 1.7rem !important; margin: 0.9rem 0 0.3rem 0 !importa
 .rr-wi2 .wi-minor {{ opacity: 0.92; padding-top: 0.2rem; }}
 .rr-waffle.small {{ grid-template-columns: repeat(20, 9px); gap: 2px; }}
 .rr-waffle.small i {{ width: 9px; height: 9px; }}
+.rr-wi-list {{ margin-top: -0.3rem; }}
+.rr-wi-list div {{ position: relative; font-size: 0.88rem; color: {MUTED}; line-height: 1.35; padding: 0.18rem 0;
+                  cursor: default; }}
+.rr-wi-list b {{ display: inline-block; min-width: 2.6rem; color: {INK}; font-weight: 700; }}
 .rr-flow-title {{ display: flex; align-items: center; gap: 0.55rem; margin: 0.15rem 0 0.6rem 0; }}
 .rr-flow-title h3.rr-flow-q {{ margin: 0 !important; }}
 .rr-stack em {{ font-style: normal; width: 5.6rem; }}
