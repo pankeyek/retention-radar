@@ -326,14 +326,17 @@ def render():
             qtext = dict(zip(levers["item"], levers["question"]))
             rank_of = {i: k + 1 for k, i in enumerate(top_items)}
             a, b = st.columns([1, 1], gap="large")
-            with a:
+            with a, st.container(key="wi_pick"):        # the key gives this box a CSS class for the hover line
                 picked = st.multiselect(
                     "Questions to improve", order, default=order[:1], max_selections=3,
                     format_func=lambda i: (f"{rank_of[i]}. " if i in rank_of else "") + f"{i}  ({effect[i]:+.1f})",
                     key=f"flow_wi_{org}_{unit}")
                 if picked:
-                    st.markdown('<div class="rr-wkey">' + " · ".join(ui.qcode(i, qtext[i]) for i in picked)
-                                + "</div>", unsafe_allow_html=True)
+                    # Hovering the k-th chosen question shows its full text here (CSS in ui.py, no reruns)
+                    lines = "".join(f'<span class="q{k + 1}"><b>{ui.esc(i)}</b> {ui.esc(qtext[i])}</span>'
+                                    for k, i in enumerate(picked[:3]))
+                    st.markdown(f'<div class="rr-wi-hover"><span class="d">Hover a question to read it</span>'
+                                f'{lines}</div>', unsafe_allow_html=True)
             with b:
                 far = st.slider("How far toward the government average", 0, 100, 100, 10, format="%d%%",
                                 key=f"flow_far_{org}_{unit}")
